@@ -1,0 +1,7 @@
+packages:
+  - 'atributos'
+  - 'productos'
+  - 'contenidos'
+  - 'microservicio-atributos'
+  - 'microservicio-productos'
+

@@ -1,0 +1,38 @@
+{
+  "name": "contenidos",
+  "private": true,
+  "sideEffects": false,
+  "type": "module",
+  "scripts": {
+    "build": "react-router build",
+    "dev": "react-router dev",
+    "start": "react-router-serve ./build/server/index.js",
+    "typecheck": "react-router typegen && tsc"
+  },
+  "dependencies": {
+    "@progress/kendo-react-buttons": "^8.0.0",
+    "@progress/kendo-react-dropdowns": "^8.0.0",
+    "@progress/kendo-react-excel-export": "^8.0.0",
+    "@progress/kendo-react-grid": "^8.0.0",
+    "@progress/kendo-react-intl": "^8.0.0",
+    "@progress/kendo-react-layout": "^8.0.0",
+    "@progress/kendo-svg-icons": "^4.5.0",
+    "@progress/kendo-theme-default": "^8.0.0",
+    "cms-web-apis": "^1.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router": "^7.9.4"
+  },
+  "devDependencies": {
+    "@react-router/dev": "^7.9.4",
+    "@react-router/node": "^7.9.4",
+    "@react-router/serve": "^7.9.4",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "typescript": "^5.7.2",
+    "vite": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
